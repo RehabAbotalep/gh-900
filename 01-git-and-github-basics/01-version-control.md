@@ -43,8 +43,8 @@ The system records who, what, and when. **Why** comes from the message you write
 
 - **History:** Every version is recorded, not just the latest.
 - **Undo:** Go back to any point before things broke.
-- **Collaboration:** Many people at one, without overwriting each other's work.
-- **Traceability:** know who changed every line and why.
+- **Collaboration:** Many people work on one project, without overwriting each other's work.
+- **Traceability:** Know who changed every line and why.
 
 ## How version control evolved
 
