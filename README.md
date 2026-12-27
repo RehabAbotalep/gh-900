@@ -41,7 +41,6 @@ Exam details can change, so check the official pages before you book:
 
 1. Read the pages in order. Each one builds on the one before it.
 2. Run the commands yourself. Reading a command is not the same as using it.
-3. Answer the review questions at the end of each page before you open the answers.
 
 ## Live course
 

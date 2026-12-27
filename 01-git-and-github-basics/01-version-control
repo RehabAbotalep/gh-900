@@ -94,26 +94,4 @@ flowchart LR
 - In a distributed system, every developer has the full history.
 - Git is a distributed version control system.
 
-## Review questions
-
-**1. Your internet connection is down. Why can you still commit your work with Git?**
-
-<details>
-<summary>Show answer</summary>
-
-Because Git is distributed. The full repository is on your machine, so a commit doesn't need a server. You only need a connection to share your work with others.
-
-</details>
-
-**2. A team uses a centralized system. The server is offline for one hour, then comes back with no data loss. What happened to the history?**
-
-<details>
-<summary>Show answer</summary>
-
-Nothing. The team couldn't commit or get updates during that hour, but the history is safe. It would only be lost if the server's data was destroyed and there was no backup.
-
-</details>
-
----
-
 [← Domain 1](README.md) · [Next: Git vs. GitHub →](02-git-vs-github.md)
