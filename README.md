@@ -1,6 +1,6 @@
 # GitHub Foundations (GH-900)
 
-A free study guide for the GitHub Foundations certification exam. It explains each topic from the beginning, starting with **why** it exists, then what it is and how to use it.
+A study guide for the GitHub Foundations certification exam. It explains each topic from the beginning, starting with **why** it exists, then what it is and how to use it.
 
 You don't need any experience with Git or GitHub to start.
 
